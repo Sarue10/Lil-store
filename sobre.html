@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nós — LILÁSTORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">LILÁ<span>STORE</span></a>
+      <nav>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="sobre.html" class="active">Sobre</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="#">🔍</a><a href="#">👤</a>
+        <a href="carrinho.html">🛒 <span class="cart-count">3</span></a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="about-hero">
+    <div class="container">
+      <h1>Somos a <span class="highlight">LILÁSTORE</span></h1>
+      <p>Moda com propósito, estilo com atitude. Conheça nossa história e o que nos move todos os dias.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <h2>Nossa História</h2>
+          <p>Fundada em 2020, a LILÁSTORE nasceu da paixão por moda e do desejo de oferecer peças que combinam design contemporâneo com qualidade excepcional.</p>
+          <p>Acreditamos que a moda é uma forma de expressão pessoal. Cada peça é cuidadosamente selecionada para garantir que você encontre exatamente o que procura.</p>
+        </div>
+        <div class="about-image">
+          <img src="img/logo.png" alt="Nossa Loja">
+        </div>
+      </div>
+      <div class="about-content" style="direction: rtl;">
+        <div class="about-text" style="direction: ltr;">
+          <h2>Nossos Valores</h2>
+          <p><strong>Sustentabilidade:</strong> Trabalhamos com fornecedores que compartilham nosso compromisso com o meio ambiente.</p>
+          <p><strong>Inclusividade:</strong> Acreditamos que moda é para todos. Nossas coleções incluem uma ampla variedade de tamanhos.</p>
+          <p><strong>Qualidade:</strong> Cada peça passa por rigoroso controle de qualidade para garantir durabilidade e conforto.</p>
+        </div>
+        <div class="about-image" style="direction: ltr;">
+          <img src="img/mascote2.png" alt="Processo de Produção">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--black-light);">
+    <div class="container">
+      <div class="section-header"><span class="label">Equipe</span><h2>Quem Faz Acontecer</h2></div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar"><img src="img/dudu.jpeg" alt="Eduardo Matos"></div>
+          <h3>Eduardo Matos</h3><div class="role">Estilista</div><p>Visionário  apaixonado por moda e inovação.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><img src="img/bia.jpeg" alt="Rafael Mendes"></div>
+          <h3>Beatriz Rodriques</h3><div class="role">Diretora Criativa</div><p>Responsável por criar coleções que definem tendências.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><img src="img/eu.jpeg" alt="Juliana Costa"></div>
+          <h3>Sarah Mantovaneli</h3><div class="role">Head de Tecnologia</div><p>Garante uma experiência de compra fluida e segura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="newsletter">
+        <h2>Fique por Dentro 📩</h2>
+        <p>Receba novidades e promoções exclusivas no seu e-mail</p>
+        <form class="newsletter-form"><input type="email" placeholder="Seu melhor e-mail..."><button type="submit" class="btn-primary">Inscrever</button></form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">LILÁ<span>STORE</span></a>
+          <p>Sua loja online de moda com peças exclusivas, design moderno e qualidade premium.</p>
+          <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">📌</a></div>
+        </div>
+        <div class="footer-col"><h3>Loja</h3><ul><li><a href="produtos.html">Novidades</a></li><li><a href="produtos.html">Feminino</a></li><li><a href="produtos.html">Masculino</a></li><li><a href="produtos.html">Promoções</a></li></ul></div>
+        <div class="footer-col"><h3>Empresa</h3><ul><li><a href="sobre.html">Sobre Nós</a></li><li><a href="#">Carreiras</a></li><li><a href="#">Blog</a></li><li><a href="#">Contato</a></li></ul></div>
+        <div class="footer-col"><h3>Ajuda</h3><ul><li><a href="#">FAQ</a></li><li><a href="#">Envio</a></li><li><a href="#">Devoluções</a></li><li><a href="#">Guia de Tamanhos</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 LILÁSTORE. Todos os direitos reservados.SarahGM</p><div class="payment-methods">💳 🏦 📱 🔐</div></div>
+    </div>
+  </footer>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navList = document.getElementById('navList');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); navList.classList.toggle('active'); });
+  </script>
+</body>
+</html>

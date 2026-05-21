@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos — LILÁSTORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">LILÁ<span>STORE</span></a>
+      <nav>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html" class="active">Produtos</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="#">🔍</a><a href="#">👤</a>
+        <a href="carrinho.html">🛒 <span class="cart-count">3</span></a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Nossa Coleção</h1>
+      <p>Peças selecionadas para todos os estilos e ocasiões</p>
+    </div>
+  </div>
+
+  <section class="products-page">
+    <div class="container">
+      <aside class="sidebar">
+        <div class="filter-group"><h3>Categorias</h3>
+          <label><input type="checkbox" checked> Camisetas</label>
+          <label><input type="checkbox"> Calças & Bermudas</label>
+          <label><input type="checkbox"> Vestidos & Saias</label>
+          <label><input type="checkbox"> Jaquetas & Casacos</label>
+          <label><input type="checkbox"> Moda Fitness</label>
+        </div>
+        <div class="filter-group"><h3>Tamanho</h3>
+          <label><input type="checkbox"> PP</label><label><input type="checkbox"> P</label>
+          <label><input type="checkbox" checked> M</label><label><input type="checkbox"> G</label><label><input type="checkbox"> GG</label>
+        </div>
+        <div class="filter-group"><h3>Preço: R$ 0 — R$ 600</h3><input type="range" class="price-range" min="0" max="600" value="600"></div>
+      </aside>
+
+      <div>
+        <div class="products-toolbar">
+          <span>Mostrando 16 de 124 resultados</span>
+          <select><option>Mais Relevantes</option><option>Menor Preço</option><option>Maior Preço</option><option>Mais Recentes</option></select>
+        </div>
+        <div class="products-list">
+          <!-- Produto 1 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">Novo</span><button class="product-wishlist">♡</button>
+              <img src="img/calçacomrenda.webp" alt="Calça com renda"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Calças</div><h3>Calça com renda</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(128)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 129,90</span><span class="price-old">R$ 179,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 2 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">-30%</span><button class="product-wishlist">♡</button>
+              <img src="img/blusadecroche.webp" alt="Blusa de Crochê"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Blusas</div><h3>Blusa de Crochê</h3>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span>(95)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 30,90</span><span class="price-old">R$ 56,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 3 -->
+          <a href="" class="product-card">
+            <div class="product-image"><button class="product-wishlist">♡</button>
+              <img src="img/vestidovermelho.jpg" alt="Vestido Elegante"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Vestidos</div><h3>Vestido Elegante</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(210)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 259,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 4 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">Hot</span><button class="product-wishlist">♡</button>
+              <img src="img/saiadeestrala.webp" alt="Saia de estrela"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Saias</div><h3>Saia de Estrela</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(176)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 70,90</span><span class="price-old">R$ 130,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 5 -->
+          <a href="" class="product-card">
+            <div class="product-image"><button class="product-wishlist">♡</button>
+              <img src="img/camisadebolinha.webp" alt="Blusa de bolinha"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Blusas</div><h3>Blusa de bolinha</h3>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span>(84)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 89,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 6 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">-20%</span><button class="product-wishlist">♡</button>
+              <img src="img/shortcouro.jpg" alt="Shorts couro"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Shorts</div><h3>Shorts de curo</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(142)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 69,90</span><span class="price-old">R$ 80,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 7 -->
+          <a href="l" class="product-card">
+            <div class="product-image"><span class="product-badge">Novo</span><button class="product-wishlist">♡</button>
+              <img src="img/calçadeflores.webp" alt="Moletom Streetwear"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Calça</div><h3>Calça com flores</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(98)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 189,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 8 -->
+          <a href="" class="product-card">
+            <div class="product-image"><button class="product-wishlist">♡</button>
+              <img src="img/casacoaranha.webp" alt="Casaco moletom"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Casaco</div><h3>Casaco  moletem com bordado de aranha </h3>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span>(76)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 149,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 9 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">-15%</span><button class="product-wishlist">♡</button>
+              <img src="img/conjuntobege.webp" alt="Conjunto"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Conjuntos</div><h3>Conjunto Bege</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(112)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 159,90</span><span class="price-old">R$ 189,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 10 -->
+          <a href="" class="product-card">
+            <div class="product-image"><button class="product-wishlist">♡</button>
+              <img src="img/blusaderenda.jpg" alt="Camisa de renda"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Blusas</div><h3>Camisa de ombros de renda</h3>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span>(64)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 69,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 11 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">Hot</span><button class="product-wishlist">♡</button>
+              <img src="img/camisalistrada.webp" alt="Calça Cargo"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Blusas</div><h3>Blusa Formal Listrada</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(135)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 104,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 12 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">-10%</span><button class="product-wishlist">♡</button>
+              <img src="img/saiajeans.webp" alt="Saia jeans"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Saias</div><h3>Saia Jeans</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(89)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 89,90</span><span class="price-old">R$ 100,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 13 -->
+          <a href="" class="product-card">
+            <div class="product-image"><button class="product-wishlist">♡</button>
+              <img src="img/calçaesportiva.webp" alt="Calça esportiva"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Esporte</div><h3>Calça esportiva</h3>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span>(52)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 90,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 14 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">Novo</span><button class="product-wishlist">♡</button>
+              <img src="img/calçacintura.webp" alt="Calça Cintura alta"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Calças</div><h3>Calça cintura alta</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(104)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 150,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 15 -->
+          <a href="" class="product-card">
+            <div class="product-image"><button class="product-wishlist">♡</button>
+              <img src="img/calçacar go.webp" alt="Calça"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Calça</div><h3>Calça Cargo masc</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(178)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 150,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+          <!-- Produto 16 -->
+          <a href="" class="product-card">
+            <div class="product-image"><span class="product-badge">-25%</span><button class="product-wishlist">♡</button>
+              <img src="img/pijamahello.webp" alt="Pijama"><div class="img-overlay"></div>
+            </div>
+            <div class="product-info"><div class="product-category">Pijama</div><h3>Pijama de frio Hello Kitty</h3>
+              <div class="product-rating"><span class="stars">★★★★★</span><span>(91)</span></div>
+              <div class="product-price"><div><span class="price-current">R$ 50,90</span><span class="price-old">R$ 100,90</span></div><button class="btn-add-cart">+</button></div>
+            </div>
+          </a>
+        </div>
+        <div class="pagination">
+          <button class="active">1</button><button>2</button><button>3</button><button>→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-bottom"><p>&copy; 2026 LILÁSTORE. Todos os direitos reservados.SarahGM</p><div class="payment-methods">💳 🏦 📱 🔐</div></div></div>
+  </footer>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navList = document.getElementById('navList');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); navList.classList.toggle('active'); });
+  </script>
+</body>
+</html>

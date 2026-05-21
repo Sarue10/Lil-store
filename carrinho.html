@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho — LILÁSTORE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">LILÁ<span>STORE</span></a>
+      <nav>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="carrinho.html" class="active">Carrinho</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="#">🔍</a><a href="#">👤</a>
+        <a href="carrinho.html">🛒 <span class="cart-count">3</span></a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="cart-page">
+    <div class="container">
+      <div class="cart-items">
+        <h1>Seu Carrinho</h1>
+        <p class="item-count">3 itens no carrinho</p>
+
+        <div class="cart-item">
+          <div class="cart-item-image">
+            <img src="img/calçacomrenda.webp" alt="Calça com renda">
+          </div>
+          <div class="cart-item-info">
+            <h3>Calça com renda</h3>
+            <div class="item-meta"><span>Tamanho: M</span><span>Cor: ciza</span></div>
+            <div class="cart-item-actions">
+              <div class="quantity-selector"><button>−</button><input type="number" value="1" min="1"><button>+</button></div>
+              <button class="remove-btn">🗑 Remover</button>
+            </div>
+          </div>
+          <div class="cart-item-price"><div class="item-price">R$ 129,90</div><div class="item-unit">R$ 129,90 cada</div></div>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-item-image">
+            <img src="img/blusafofa.webp" alt="Blusa com laço">
+          </div>
+          <div class="cart-item-info">
+            <h3>Blusa Com laço</h3>
+            <div class="item-meta"><span>Tamanho: p</span><span>Cor: Vermelho</span></div>
+            <div class="cart-item-actions">
+              <div class="quantity-selector"><button>−</button><input type="number" value="1" min="1"><button>+</button></div>
+              <button class="remove-btn">🗑 Remover</button>
+            </div>
+          </div>
+          <div class="cart-item-price"><div class="item-price">R$ 199,90</div><div class="item-unit">R$ 199,90 cada</div></div>
+        </div>
+
+        <div class="cart-item">
+          <div class="cart-item-image">
+            <img src="img/jaquetamotoqueiro.webp" alt="Jaqueta Motoqueiro">
+          </div>
+          <div class="cart-item-info">
+            <h3>Jaqueta estilo Motoqueiro</h3>
+            <div class="item-meta"><span>Tamanho: M</span><span>Cor: Preto</span></div>
+            <div class="cart-item-actions">
+              <div class="quantity-selector"><button>−</button><input type="number" value="2" min="1"><button>+</button></div>
+              <button class="remove-btn">🗑 Remover</button>
+            </div>
+          </div>
+          <div class="cart-item-price"><div class="item-price">R$ 699,80</div><div class="item-unit">R$ 349,90 cada</div></div>
+        </div>
+      </div>
+
+      <div class="cart-summary">
+        <h2>Resumo do Pedido</h2>
+        <div class="summary-row"><span class="label">Subtotal</span><span class="value">R$ 1.029,60</span></div>
+        <div class="summary-row"><span class="label">Frete</span><span class="value" style="color: #4caf50;">Grátis</span></div>
+        <div class="summary-row"><span class="label">Desconto</span><span class="value" style="color: var(--lilas);">- R$ 51,48</span></div>
+        <div class="summary-row total"><span class="label">Total</span><span class="value">R$ 978,12</span></div>
+        <div class="coupon-input"><input type="text" placeholder="Cupom de desconto"><button>Aplicar</button></div>
+        <button class="btn-primary">Finalizar Compra →</button>
+        <p class="secure-note">🔒 Compra 100% segura e criptografada</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-bottom"><p>&copy; 2026 LILÁSTORE. Todos os direitos reservados.SarahGM</p><div class="payment-methods">💳 🏦 📱 🔐</div></div></div>
+  </footer>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navList = document.getElementById('navList');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); navList.classList.toggle('active'); });
+  </script>
+</body>
+</html>

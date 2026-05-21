@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LILÁSTORE — Moda & Estilo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">LILÁ<span>STORE</span></a>
+      <nav>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="produtos.html">Produtos</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="carrinho.html">Carrinho</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="#">🔍</a><a href="#">👤</a>
+        <a href="carrinho.html">🛒 <span class="cart-count">3</span></a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Nova Coleção 2026</div>
+        <h1>Descubra o <span class="highlight">Estilo</span> que Define Você</h1>
+        <p>Roupas exclusivas com design moderno e qualidade premium. Vista-se com atitude e personalidade.</p>
+        <div class="hero-buttons">
+          <a href="produtos.html" class="btn-primary">Explorar Coleção →</a>
+          <a href="sobre.html" class="btn-secondary">Saiba Mais</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <!-- SUBSTITUA PELA SUA FOTO PRINCIPAL (ex: imagens/hero.jpg) -->
+          <img src="img/casacoemo.webp" alt="Modelo da coleção">
+        </div>
+        <div class="hero-float-card card-1">
+          <div class="float-card-label">Novos Estilos</div>
+          <div class="float-card-value">+250</div>
+        </div>
+        <div class="hero-float-card card-2">
+          <div class="float-card-label">Clientes Felizes</div>
+          <div class="float-card-value">12K+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Categorias</span>
+        <h2>Explore por Categoria</h2>
+      </div>
+      <div class="categories-grid">
+        <a href="produtos.html" class="category-card">
+          <img src="img/blusafofa.webp" alt="Camisetas">
+          <div class="cat-info"><h3>Camisetas</h3><span>86 produtos</span></div>
+        </a>
+        <a href="produtos.html" class="category-card">
+          <img src="img/calçacomestraz.webp" alt="Calças">
+          <div class="cat-info"><h3>Calças</h3><span>64 produtos</span></div>
+        </a>
+        <a href="produtos.html" class="category-card">
+          <img src="img/vestidorosa.jpg" alt="Vestidos">
+          <div class="cat-info"><h3>Vestidos</h3><span>52 produtos</span></div>
+        </a>
+        <a href="produtos.html" class="category-card">
+          <img src="img/jaqueta.webp" alt="Jaquetas">
+          <div class="cat-info"><h3>Jaquetas</h3><span>38 produtos</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--black-light);">
+    <div class="container">
+      <div class="section-header">
+        <span class="label">Destaques</span>
+        <h2>Mais Vendidos</h2>
+      </div>
+      <div class="products-grid">
+        <a href="" class="product-card">
+          <div class="product-image">
+            <span class="product-badge">Novo</span>
+            <button class="product-wishlist">♡</button>
+            <img src="img/saiadeflores.webp" alt="Saia de tule com flores">
+            <div class="img-overlay"></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Saias</div>
+            <h3>Saia de tule com Flores</h3>
+            <div class="product-rating"><span class="stars">★★★★★</span><span>(128)</span></div>
+            <div class="product-price"><div><span class="price-current">R$ 56,90</span><span class="price-old">R$ 130,90</span></div><button class="btn-add-cart">+</button></div>
+          </div>
+        </a>
+        <a href="" class="product-card">
+          <div class="product-image">
+            <span class="product-badge">-30%</span>
+            <button class="product-wishlist">♡</button>
+            <img src="img/calçamasculina.jpg" alt="Calça Wide Leg">
+            <div class="img-overlay"></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Calças</div>
+            <h3>Calça masculina</h3>
+            <div class="product-rating"><span class="stars">★★★★☆</span><span>(95)</span></div>
+            <div class="product-price"><div><span class="price-current">R$ 199,90</span><span class="price-old">R$ 289,90</span></div><button class="btn-add-cart">+</button></div>
+          </div>
+        </a>
+        <a href="" class="product-card">
+          <div class="product-image">
+            <button class="product-wishlist">♡</button>
+            <img src="img/vestidoglitter.jpg" alt="Vestido De festa">
+            <div class="img-overlay"></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Vestidos</div>
+            <h3>Vestido Vermelho com gliter</h3>
+            <div class="product-rating"><span class="stars">★★★★★</span><span>(210)</span></div>
+            <div class="product-price"><div><span class="price-current">R$ 259,90</span></div><button class="btn-add-cart">+</button></div>
+          </div>
+        </a>
+        <a href="" class="product-card">
+          <div class="product-image">
+             <img src="img/jaquetamotoqueiro.webp" alt="Jaqueta estilo motoqueiro">
+            <span class="product-badge">Hot</span>
+            <button class="product-wishlist">♡</button>
+            <img src="img/jaquetamotoqueiro.webp" alt="Jaqueta estilo motoqueiro">
+            <div class="img-overlay"></div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Jaquetas</div>
+            <h3>Jaqueta estilo motoqueiro</h3>
+            <div class="product-rating"><span class="stars">★★★★★</span><span>(176)</span></div>
+            <div class="product-price"><div><span class="price-current">R$ 349,90</span><span class="price-old">R$ 449,90</span></div><button class="btn-add-cart">+</button></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-content">
+          <span class="label">Oferta Especial</span>
+          <h2>Até 50% OFF na Coleção de Verão</h2>
+          <p>Aproveite descontos incríveis em peças selecionadas. Promoção por tempo limitado!</p>
+          <a href="produtos.html" class="btn-primary">Aproveitar Agora →</a>
+        </div>
+        <div class="promo-visual">
+          <!-- SUBSTITUA PELA FOTO DO BANNER (ex: imagens/promo.jpg) -->
+          <img src="img/blusaverão.jpg" alt="Promoção Verão" style="width:100%;max-width:350px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--black-light);">
+    <div class="container">
+      <div class="section-header"><span class="label">Benefícios</span><h2>Por que nos escolher?</h2></div>
+      <div class="features-grid">
+        <div class="feature-card"><div class="feature-icon">🚚</div><h3>Frete Grátis</h3><p>Entrega gratuita acima de R$ 199,90</p></div>
+        <div class="feature-card"><div class="feature-icon">🔄</div><h3>Troca Fácil</h3><p>30 dias para trocar ou devolver</p></div>
+        <div class="feature-card"><div class="feature-icon">🔒</div><h3>Pagamento Seguro</h3><p>Dados protegidos com criptografia</p></div>
+        <div class="feature-card"><div class="feature-icon">💬</div><h3>Suporte 24/7</h3><p>Atendimento dedicado a qualquer hora</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="newsletter">
+        <h2>Fique por Dentro 📩</h2>
+        <p>Receba novidades e promoções exclusivas no seu e-mail</p>
+        <form class="newsletter-form"><input type="email" placeholder="Seu melhor e-mail..."><button type="submit" class="btn-primary">Inscrever</button></form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">LILÁ<span>STORE</span></a>
+          <p>Sua loja online de moda com peças exclusivas, design moderno e qualidade premium.</p>
+          <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">📌</a></div>
+        </div>
+        <div class="footer-col"><h3>Loja</h3><ul><li><a href="produtos.html">Novidades</a></li><li><a href="produtos.html">Feminino</a></li><li><a href="produtos.html">Masculino</a></li><li><a href="produtos.html">Promoções</a></li></ul></div>
+        <div class="footer-col"><h3>Empresa</h3><ul><li><a href="sobre.html">Sobre Nós</a></li><li><a href="#">Carreiras</a></li><li><a href="#">Blog</a></li><li><a href="#">Contato</a></li></ul></div>
+        <div class="footer-col"><h3>Ajuda</h3><ul><li><a href="#">FAQ</a></li><li><a href="#">Envio</a></li><li><a href="#">Devoluções</a></li><li><a href="#">Guia de Tamanhos</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 LILÁSTORE. Todos os direitos reservados.SarahGM</p><div class="payment-methods">💳 🏦 📱 🔐</div></div>
+    </div>
+  </footer>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navList = document.getElementById('navList');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); navList.classList.toggle('active'); });
+  </script>
+</body>
+</html>
